@@ -1,0 +1,53 @@
+/* A reusable form container style */
+.formContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-bg-contrast);
+    padding: 20px;
+
+width: 350px}
+
+
+.title{
+    font-size: 35px;
+    text-transform: capitalize;
+    
+}
+/* Each field item */
+.formItem {
+    width: 90%;
+}
+
+/* Label styling */
+.formLabel {
+     
+}
+
+/* Input box */
+.formInput {
+}
+
+.formInput:focus {
+     
+}
+
+/* Description text */
+.formDescription {
+   
+}
+
+/* Error message */
+.formMessage {
+     
+}
+
+/* Submit button */
+.submitButton {
+    cursor: pointer;
+}
+
+.submitButton:hover {
+}
